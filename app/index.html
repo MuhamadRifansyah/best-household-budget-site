@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard — HomeBudget</title>
+<meta name="description" content="HomeBudget: a household budget planner — month overview, transactions, budgets, bills, savings goals and reports, all in one place.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand"><span class="logo" aria-hidden="true">$</span><span><strong>HomeBudget</strong><small>Household budget planner · November 2026</small></span></div>
+    <nav aria-label="Main navigation">
+      <a class="nav-link active" href="#/dashboard">Dashboard</a>
+      <a class="nav-link" href="#/transactions">Transactions</a>
+      <a class="nav-link" href="#/budgets">Budgets</a>
+      <a class="nav-link" href="#/bills">Bills</a>
+      <a class="nav-link" href="#/goals">Goals</a>
+      <a class="nav-link" href="#/reports">Reports</a>
+    </nav>
+  </div>
+</header>
+<main id="view" class="container"></main>
+<footer class="site-footer">
+  <div class="container">
+    <p>HomeBudget — a household budget planner. All figures are sample data for a fictional household (November 2026, USD); your edits are saved in this browser only (localStorage) and never leave your device.</p>
+    <p>Built as a static site: no tracking, no network requests, all charts drawn locally.</p>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
